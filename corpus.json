@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/salta/acts",
+ "path": "argentina/salta/acts",
+ "acts": 1496,
+ "future_branch": "futuro",
+ "publisher": "Cámara de Diputados de la Provincia de Salta",
+ "name": "Salta",
+ "code": "AR-A",
+ "language": "es",
+ "coverage": "1496 acts, 1496 dated versions from 1855-10-25 to 2026-10-25; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1855-10-25",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Cámara de Diputados de la Provincia de Salta.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
